@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Local IT Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Local IT Dashboard</h1>
+    <p>System Status · Tools · Logs</p>
+  </header>
+
+  <main class="grid">
+    <section class="card" id="dashboardCard">
+      <h2>System Status</h2>
+      <ul>
+        <li>App State: <span class="ok">Running</span></li>
+        <li>Connection: <span class="ok">Local</span></li>
+        <li>Last Check: <span id="lastCheck"></span></li>
+      </ul>
+      <button onclick="runCheck()">Run Check</button>
+    </section>
+
+    <section class="card" id="loginCard">
+      <h2>Login Simulator</h2>
+      <input id="user" placeholder="Username" />
+      <input id="pass" type="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+      <p id="loginResult"></p>
+    </section>
+
+    <section class="card" id="logCard">
+      <h2>Activity Log</h2>
+      <ul id="log" class="log"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 · Local IT Dashboard</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
